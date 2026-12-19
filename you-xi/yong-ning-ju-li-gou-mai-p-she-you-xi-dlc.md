@@ -4,9 +4,9 @@
 
 你们 P 社游戏 DLC 越出越多而且越来越贵, 甚至内容还越来越少了. 尤其是你们群星, 游戏内数值一砍再砍, 然后出 DLC 弥补之前砍掉的数值. 鉴于 P 社如此摆烂, 那没办法了, 只能凝聚力购买 DLC 了
 
-所谓凝聚力购买, 简单地说就是通过某种方式, 让游戏认为玩家拥有 DLC. 当然, **首先要有正版本体**
+所谓凝聚力购买, 简单地说就是通过某种方式让游戏认为玩家拥有 DLC. 当然, **首先要有正版本体**
 
-很多老玩家可能知道 ScreamAPI, 但是现在有一款更为方便的集成破解环境 [CreamInstaller](https://github.com/pointfeev/CreamInstaller)(Github 仓库已被 DMCA takedown, 请至著名俄罗斯论坛 [cs.rin.ru](https://cs.rin.ru/forum/viewtopic.php?f=29\&t=117227) 下载)
+很多老玩家可能知道 CreamAPI, 但是现在有一款更为方便的集成破解环境 [CreamInstaller](https://github.com/pointfeev/CreamInstaller)(原始Github 仓库已被 DMCA takedown, 原始著名俄罗斯论坛 [cs.rin.ru](https://cs.rin.ru/forum/viewtopic.php?f=29\&t=117227) 上的作者也不更新了. 新的接任者 FrogMaster 的[俄罗斯论坛帖子](https://cs.rin.ru/forum/viewtopic.php?f=20\&t=154539)以及对应的 [Github 项目](https://github.com/FroggMaster/CreamInstaller)仍在顶风作案)
 
 <figure><img src="../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
 
